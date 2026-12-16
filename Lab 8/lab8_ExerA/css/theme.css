@@ -1,0 +1,121 @@
+
+/* =========================================================
+   1. Custom Brand Variables & Bootstrap Overrides
+   ========================================================= */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* =========================================================
+   2. Typography & Global Styles
+   ========================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+/* =========================================================
+   3. Brand Utility & Button Classes
+   ========================================================= */
+.bg-brand-dark {
+  background-color: #0B3C49;
+}
+
+.bg-brand-sand {
+  background-color: #FDF6E7;
+}
+
+.bg-accent {
+  background-color: #F2B544;
+}
+
+.text-accent {
+  color: #F2B544;
+}
+
+/* Custom Branded Accent Button */
+.btn-accent {
+  background-color: #F2B544;
+  border-color: #D99B26;
+  color: #22333B;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #E0A332;
+  border-color: #C78A1B;
+  color: #1A202C;
+}
+
+
+/* Active Nav Link Highlight */
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #F2B544;
+  font-weight: 600;
+}
+
+/* =========================================================
+   4. Hero Carousel Styling
+   ========================================================= */
+.hero-slide {
+  height: 460px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.92), rgba(14, 116, 144, 0.85));
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, rgba(14, 116, 144, 0.9), rgba(21, 94, 117, 0.88));
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.94), rgba(19, 78, 74, 0.85));
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+/* =========================================================
+   5. Room Card Image Placeholders & Hover Lift
+   ========================================================= */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12) !important;
+}
+
+.room-img {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-1 {
+  background-image: linear-gradient(120deg, #0E7490, #38BDF8);
+}
+
+.room-img-2 {
+  background-image: linear-gradient(120deg, #D97706, #0E7490);
+}
+
+.room-img-3 {
+  background-image: linear-gradient(120deg, #0B3C49, #2DD4BF);
+}
