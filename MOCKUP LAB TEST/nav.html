@@ -6,6 +6,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .hero-section {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("photographer.jpg");
+      min-height: 60vh;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 60px 0;
+    }
+
+    .profile-img {
+      width: 128px;
+      height: 128px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-bottom: 15px;
+    }
+</style>
+
 </head>
 <body>
 
@@ -31,5 +60,28 @@
     </ul>
   </div>
 </nav>
+  <!-- Hero Section (Side-by-Side Profiles) -->
+  <section id="about" class="hero-section">
+    <div class="container text-center">
+      <div class="row g-5">
+        <!-- Profile 1: Nabilah -->
+        <div class="col-md-6">
+          <img src="nabilah.jpeg" alt="Nabilah Husna" class="profile-img">
+          <h1 class="fs-2 fw-bold">I am Nabilah Husna</h1>
+          <p class="lead">And I'm a Software Engineer</p>
+          <a href="#contact" class="btn btn-light px-4 py-2">Contact Me</a>
+        </div>
+
+        <!-- Profile 2: Syafiqah -->
+        <div class="col-md-6">
+          <img src="syafiqah.jpeg" alt="Nur Syafiqah Elyana" class="profile-img">
+          <h1 class="fs-2 fw-bold">I am Nur Syafiqah Elyana</h1>
+          <p class="lead">And I'm a Software Engineer</p>
+          <a href="#contact" class="btn btn-light px-4 py-2">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </body>
 </html>
